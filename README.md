@@ -1,43 +1,71 @@
-# Swim School Administration Console Application (Java 8)
+# Swim School Admin System (Java 8)
 
-This is a Java 8 console-based administration system designed to manage group swimming lessons, instructors, student qualifications, and waiting lists. The application simulates a weekly swim school operation with three levels of students: Novice, Improver, and Advanced.
-
----
+A Java 8 console application for running a swim school's weekly group lessons. It manages students, instructors, classes, qualifications and waiting lists, all through a text menu.
 
 ## Features
 
-- Manage swim students, instructors, and scheduled classes
-- Handle lesson assignments and availability
-- Record swim qualifications and handle level transitions
-- Maintain waiting lists for new or progressing students
-- View class, student, and instructor details interactively
-- Uses **console I/O only** (no external files or databases)
+- Manage students, instructors and scheduled classes
+- Assign students to lessons and check availability
+- Record qualifications and move students up a level
+- Keep waiting lists for new or progressing students
+- View class, student and instructor details
 
----
+## How the School Works
 
-## System Overview
+**Swim levels**
+- Novice
+- Improver
+- Advanced
 
-### Swim Levels
-- **Novice**
-- **Improver**
-- **Advanced**
+**Schedule**
+- Lessons run on Monday, Wednesday and Friday
+- Time slots run from 17:00 to 19:30, every 30 minutes
 
-### Days & Time Slots
-- Monday, Wednesday, Friday
-- Time slots: 17:00 – 19:30 (every 30 minutes)
+**Instructors**
+- Qualified to teach every level
+- Can take several lessons a week
 
-### Instructors
-- Qualified to teach all levels
-- Can be assigned to multiple lessons per week
+**Students**
+- Attend one lesson a week
+- Move up a level after an instructor's assessment
+- Go on a waiting list if no place is free
 
-### Students
-- Attend **one session per week**
-- Can **progress levels** through instructor assessment
-- Can be placed on **waiting lists** for level upgrade or entry
+## Project Structure
 
----
+```
+swim-school-admin-system/
+├── src/           # Java source code
+├── test/          # Tests
+├── nbproject/     # NetBeans project settings
+├── build.xml      # Ant build script
+├── manifest.mf    # JAR manifest
+└── LICENSE
+```
 
-- **No external files or databases**: all data is coded directly in Java.
-- Data added during runtime is **volatile** and will be lost after exit.
-- All classes are **well-encapsulated**, with proper object interaction.
+## Getting Started
 
+### Requirements
+
+- Java 8 (JDK) or later
+- Apache Ant, or NetBeans
+
+### Run in NetBeans
+
+1. **File → Open Project** and select the folder.
+2. Press **Run** (F6).
+
+### Run from the command line
+
+```bash
+ant jar
+java -jar dist/Task2.jar
+```
+
+## Notes
+
+- All data is hard-coded in Java. The program uses no files or database.
+- Anything you add while it runs is lost when you exit.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
