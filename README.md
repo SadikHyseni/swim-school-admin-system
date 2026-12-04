@@ -64,6 +64,16 @@ java -jar dist/Task2.jar
 
 Or just `ant run`. To run the tests, put `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` in `lib/`, then `ant test`.
 
+### Run without Ant (e.g. GitHub Codespaces)
+
+Only a JDK is needed. From the project folder:
+
+```bash
+mkdir -p out && javac -d out src/swimschool/*.java && java -cp out swimschool.Main
+```
+
+To try it in the browser: on GitHub click **Code → Codespaces → Create codespace on main**, then paste the command above into the terminal.
+
 ## Notes
 
 - All data is hard-coded in Java. The program uses no files or database.
