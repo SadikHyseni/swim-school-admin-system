@@ -34,8 +34,9 @@ A Java 8 console application for running a swim school's weekly group lessons. I
 
 ```
 swim-school-admin-system/
-├── src/           # Java source code
-├── test/          # Tests
+├── src/swimschool/   # Java source code (Main is the entry point)
+├── test/swimschool/  # JUnit 4 tests
+├── lib/              # put JUnit jars here for ant test
 ├── nbproject/     # NetBeans project settings
 ├── build.xml      # Ant build script
 ├── manifest.mf    # JAR manifest
@@ -60,6 +61,8 @@ swim-school-admin-system/
 ant jar
 java -jar dist/Task2.jar
 ```
+
+Or just `ant run`. To run the tests, put `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` in `lib/`, then `ant test`.
 
 ## Notes
 
